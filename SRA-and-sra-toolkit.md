@@ -27,7 +27,10 @@ For **paired end** data, we can also attach the following flag to split the file
 
 `singularity exec -B /data/yourname/ practical_1.simg fastq-dump --split-files --gzip ACCESSION`
 
-**Read the accession entry at SRR649944 to see what command is best for this data, then download and zip the accession number**
+**Read the accession entry at SRR649944 to see what command is best for this data (ie whether it is paired end or single end), then download and zip the accession number**
+
+**With the result, `gunzip` the .gz extension and count the number of reads. Then `gzip` the file again when complete.** 
+
 
 Proceed to the QC section to continue with the practical!
 
