@@ -15,8 +15,21 @@ This will allow you to see how many reads are in a given file.
 
 ### Download and conversion
 
-Conveniently, there is a package named **sra-toolkit** that facilitates easy querying of the SRA database. By using the `prefetch` command on an accession number, a file in sra format can be downloaded. For this practical however, we can use a quicker and cleaner syntax that will download the file and convert it to fastq format in the same command. This can all be called from the first 
+Conveniently, there is a package named **sra-toolkit** that facilitates easy querying of the SRA database. By using the `prefetch` command on an accession number, a file in sra format can be downloaded. For this practical however, we can use a quicker and cleaner syntax that will download the file and convert it to fastq format in the same command. This can all be called from the singularity container provided in your data directory as such:
 
+`singularity exec -B /data/yourname/ practical_1.simg fastq-dump ACCESSION` 
+
+Raw .fastq files are usually big - and not necessary, so we can zip them up using compression straight from this command: 
+
+`singularity exec -B /data/yourname/ practical_1.simg fastq-dump --gzip ACCESSION`
+
+For paired end data, we can also attach the following flag to split the files accordingly
+
+`singularity exec -B /data/yourname/ practical_1.simg fastq-dump --split-files --gzip ACCESSION`
+
+**Read the accession entry at SRR649944 to see what command is best for this data, then download and zip the accession number**
+
+Proceed to the QC section to continue with the practical!
 
 
 
