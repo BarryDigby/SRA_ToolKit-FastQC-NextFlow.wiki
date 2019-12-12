@@ -23,7 +23,7 @@ Raw .fastq files are usually big - and not necessary, so we can zip them up usin
 
 `singularity exec -B /data/yourname/ practical_1.simg fastq-dump --gzip ACCESSION`
 
-For paired end data, we can also attach the following flag to split the files accordingly
+For **paired end** data, we can also attach the following flag to split the files accordingly
 
 `singularity exec -B /data/yourname/ practical_1.simg fastq-dump --split-files --gzip ACCESSION`
 
